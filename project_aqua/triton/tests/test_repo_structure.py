@@ -26,6 +26,7 @@ class TestRepoStructure(unittest.TestCase):
             "comms_safety",
             "comms_safety/sensors",
             "comms_safety/sensors/gps_imu_config",
+            "firmware_esp32",
             "avoidance_gnc",
             "avoidance_gnc/ekf_config",
             "ground_station",

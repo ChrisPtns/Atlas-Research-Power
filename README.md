@@ -13,8 +13,9 @@ Atlas-Research-Power/
 └── project_aqua/
     └── triton/
         ├── src2/                 # Πυρήνας ROS 2 (state machine, ALOS path planner, PWM mixer)
-        ├── perception/           # Κάμερα (RPi Cam v3), YOLOv8/v11, OpenCV HSV backup
-        ├── comms_safety/         # LoRa (E22-900T30D-V2), PCA9685, αισθητήρες (INA226, DS18B20, BME280, Leak, Ultrasonic, GPS/IMU)
+        ├── perception/           # Κάμερα (V4L2/USB), YOLOv8/v11, OpenCV HSV backup
+        ├── comms_safety/         # LoRa (E22-900T30D), PCA9685, αισθητήρες (INA226, DS18B20, BME280, Leak, Ultrasonic, GPS/IMU)
+        ├── firmware_esp32/       # Firmware / bridge για ESP32-S3 (N16R8)
         ├── avoidance_gnc/        # Local obstacle avoidance & EKF config (robot_localization)
         ├── ground_station/       # Σταθμός εδάφους: LoRa parser, GCS Dashboard, Manual override
         ├── tools/                # Pre-flight check & rosbag2 recording/replay
